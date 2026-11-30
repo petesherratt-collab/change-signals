@@ -652,6 +652,127 @@
    ],
    "expected": true,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "20 Nov 2026",
+     "Yeovil",
+     "Up to \u00a319,882 plus OTE of \u00a323,000",
+     "0"
+    ],
+    [
+     "Class 1 Driver - Nights",
+     "30 Nov 2026",
+     "\u00a344,634 basic plus benefits and bonus",
+     "48"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "board",
+    [
+     "Caroline joined the Board and Executive team in May 2026 as Chief Financial Officer.",
+     "Buying Director",
+     "Appointed Buying Director in April 2018. Responsible for all product assets and leads creative, sourcing, technical, supply chain and inventory. Tim has over 20 years of tile industry experience and before joining Topps Tiles held senior leadership positions with UK tile distributors and multinational tile manufacturers. His expert knowledge and innovative approach have seen progress to the position of Buying Director, after joining Topps Tiles as a Buyer in 2005."
+    ],
+    [
+     "Caroline joined the Board and Executive team in May 2026 as Chief Financial Officer. Caroline is accountable for Finance Legal and Company Secretariat and Property across Topps Group.",
+     "Group Buying Director",
+     "Tim joined Topps Group following a successful career spanning more than 20 years in the tile industry across both distribution and manufacturing. As Group Buying Director, he is responsible for product, technical, sustainability and quality across the Group, while also leading CTD Housebuilder, Parkside Architectural Tiles and Fired Earth. His extensive industry expertise supports the Group's growth, innovation and customer proposition.",
+     "Nick Ashworth",
+     "Interim Group Marketing Director",
+     "Nick Ashworth is Interim Group Marketing Director responsible for marketing strategy and customer insight. He brings over 20 years' marketing and commercial leadership experience across home improvement and retail, including senior roles at DFS and Headlam."
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Stores - Seasonal Sales Assistant",
+     "27 Nov 2026",
+     "Westfield White City",
+     "Seasonal Sales Assistant",
+     "27 Nov 2026",
+     "Oxford",
+     "Curtain and Blind Fitter",
+     "27 Nov 2026",
+     "Gloucester",
+     "Made to Measure Fitter",
+     "Sales Assistant - Key Holder",
+     "26 Nov 2026",
+     "Llandudno",
+     "Seasonal Barista/Coffee Shop Assistant",
+     "26 Nov 2026",
+     "Kingston, South-West London",
+     "Cloud Network Engineer",
+     "26 Nov 2026",
+     "Technology",
+     "133"
+    ],
+    [
+     "Fixed Term Contract Customer Service Advisor",
+     "30 Nov 2026",
+     "Not Specified",
+     "Customer Service Advisor",
+     "Home working",
+     "Seasonal Sales Assistant - Host",
+     "30 Nov 2026",
+     "Merthyr",
+     "Barista/Coffee Shop Assistant",
+     "30 Nov 2026",
+     "Leeds",
+     "Seasonal Sales Assistant - Self Service Tills",
+     "30 Nov 2026",
+     "Cambridge",
+     "Store Operations Team Leader",
+     "30 Nov 2026",
+     "Erdington",
+     "Team Leader - Stores",
+     "Data Protection Compliance Manager (12 Months FTC)",
+     "30 Nov 2026",
+     "Please Select",
+     "Fixed Term Contract",
+     "114"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "16 November 2026"
+    ],
+    [
+     "30 November 2026",
+     "30 November 2026"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [],
+    [
+     "Bilham Lawn",
+     "Bilham Lawn",
+     "Bilham Lawn",
+     "Bilham Lawn"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -807,10 +928,52 @@
    "outcome": "REMOTE_ERROR",
    "error": "OPENROUTER_RESPONSE_INVALID",
    "ms": 8195.785470999994
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 11300.714184
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 10995.473977000003
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 11283.030874000018
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 10223.394009999993
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 9111.631684000002
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 11472.637222000003
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 11407.020676000002
   }
  ],
  "demotions": [],
- "disagreements": 10,
+ "disagreements": 12,
  "example_conflicts": 0,
  "repeat_streak": 0
 }
