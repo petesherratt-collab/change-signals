@@ -11,5 +11,6 @@
 | 2026-11-24 | Marston's | buy | open | 2026-11-25 | 49.50 | 2026-11-30 | 46.95 | £934.31 | −£65.69 | £18.58 |
 | 2026-11-25 | Dunelm | sell | avoided | 2026-11-26 | 892.50 | 2026-11-30 | 859.50 | £948.63 | −£51.37 | −£0.69 |
 | 2026-11-30 | Topps Group | buy | waiting for next close | | | | | | | |
+| 2026-12-02 | Hollywood Bowl Group | buy | waiting for next close | | | | | | | |
 
 Prices are Yahoo Finance daily closes (UK shares in pence). Open trades are valued at the latest close.

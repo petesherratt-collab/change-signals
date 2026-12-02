@@ -773,6 +773,106 @@
    ],
    "expected": false,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "board",
+    [
+     "Natalia is currently a non-executive Director of Popeyes France."
+    ],
+    [
+     "Natalia is currently a non-executive Director of Popeyes France and non-executive Director of Entain plc."
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "board",
+    [],
+    [
+     "Simon Dodd"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Fixed Term Contract Customer Service Advisor",
+     "30 Nov 2026",
+     "Not Specified",
+     "Customer Service Advisor",
+     "Home working",
+     "Seasonal Sales Assistant - Host",
+     "30 Nov 2026",
+     "Merthyr",
+     "30 Nov 2026",
+     "Seasonal Sales Assistant - Self Service Tills",
+     "30 Nov 2026",
+     "Cambridge",
+     "Store Operations Team Leader",
+     "30 Nov 2026",
+     "Erdington",
+     "Team Leader - Stores",
+     "Data Protection Compliance Manager (12 Months FTC)",
+     "30 Nov 2026",
+     "Hybrid (Leicester, United Kingdom)",
+     "Please Select",
+     "Fixed Term Contract",
+     "114"
+    ],
+    [
+     "Seasonal Sales Assistant",
+     "01 Dec 2026",
+     "Customer Experience Manager",
+     "01 Dec 2026",
+     "Northern Ireland",
+     "Store Coaches",
+     "Seasonal Sales Assistant",
+     "01 Dec 2026",
+     "Paisley",
+     "01 Dec 2026",
+     "Craigavon",
+     "Seasonal Evening Sales Assistant",
+     "01 Dec 2026",
+     "Watford",
+     "Seasonal Evening Sales Assistant",
+     "01 Dec 2026",
+     "Watford",
+     "109"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "23 November 2026"
+    ],
+    [
+     "01 December 2026",
+     "Moonpig Group Plc - Total Voting Rights"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "Latest"
+    ],
+    []
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -970,10 +1070,58 @@
    "outcome": "REMOTE_ERROR",
    "error": "OPENROUTER_RESPONSE_INVALID",
    "ms": 11407.020676000002
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 10739.385459000005
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 8519.308625999998
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 10287.148106000019
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 9375.422174999983
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 8660.094665000031
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 8645.668903999991
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 11928.600671000026
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 9702.092077000032
   }
  ],
  "demotions": [],
- "disagreements": 12,
+ "disagreements": 15,
  "example_conflicts": 0,
  "repeat_streak": 0
 }
