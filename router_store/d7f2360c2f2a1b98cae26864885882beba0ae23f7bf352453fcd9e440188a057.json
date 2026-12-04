@@ -914,6 +914,109 @@
    ],
    "expected": false,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Finance Manager - Digital Trade",
+     "02 Dec 2026",
+     "Leicester, United Kingdom",
+     "Finance",
+     "Store Operations Team Leader",
+     "02 Dec 2026",
+     "Rochdale",
+     "Digital Launch Assistant-12Months FTC",
+     "02 Dec 2026",
+     "Leicester, United Kingdom, Hybrid (Leicester, United Kingdom)",
+     "Digital Trading",
+     "Fixed Term Contract",
+     "02 Dec 2026",
+     "Inverness, Scotland",
+     "3.5t Delivery Driver",
+     "02 Dec 2026",
+     "Barnsley",
+     "Home Delivery",
+     "Customer Experience Manager",
+     "01 Dec 2026",
+     "Northern Ireland",
+     "Store Coaches",
+     "111"
+    ],
+    [
+     "Staff Quality Engineer",
+     "04 Dec 2026",
+     "Hybrid (Leicester/London - United Kingdom)",
+     "Software Engineering",
+     "04 Dec 2026",
+     "Horsham, United Kingdom",
+     "04 Dec 2026",
+     "Horsham, United Kingdom",
+     "04 Dec 2026",
+     "Chichester",
+     "04 Dec 2026",
+     "Chichester",
+     "Coffee Shop Team Leader",
+     "04 Dec 2026",
+     "Cwmbran",
+     "109"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "Dunelm brings wider homewares offer to Ireland with 13-store rebrand",
+     "Expanded product range and refitted stores offer more value and choice to Irish shoppers"
+    ],
+    [
+     "Dunelm Launches On TikTok Shop With Exclusive Bundles",
+     "Homewares retailer builds on its TikTok presence with shoppable content, creator partnerships and exclusive bundles"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "board",
+    [
+     "Senior Independent Non-Executive Director and Speak Up Champion",
+     "Senior Independent Non-Executive Director and Speak Up Champion",
+     "Audit and Risk, Nomination and Remuneration.",
+     "Independent Non-Executive Director, ESG Champion, People Champion and Chair of Saga Money",
+     "Independent Non-Executive Director, ESG Champion, People Champion and Chair of Saga Money",
+     "Nomination and Remuneration."
+    ],
+    [
+     "Senior Independent Non-Executive Director; Chair of the Audit and Risk and Nomination Committees; and Speak Up Champion",
+     "Senior Independent Non-Executive Director; Chair of the Audit and Risk and Nomination Committees; and Speak Up Champion",
+     "Audit and Risk (Chair), Nomination (Chair) and Remuneration.",
+     "Independent Non-Executive Director; Chair of the Remuneration Committee; ESG Champion; People Champion; and Chair of Saga Money",
+     "Independent Non-Executive Director; Chair of the Remuneration Committee; ESG Champion; People Champion; and Chair of Saga Money",
+     "Nomination and Remuneration (Chair)."
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "17 Aug 2026",
+     "ASOS appoints Jon Bennett as Menswear Product Director for ASOS Design"
+    ],
+    [
+     "04 Dec 2026",
+     "ASOS continues to strengthen menswear offer with the launch of Dime, Aelfric Eden, Colt MCR and Billionaire Boys Club"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -1177,10 +1280,46 @@
    "outcome": "REMOTE_ERROR",
    "error": "OPENROUTER_RESPONSE_INVALID",
    "ms": 7914.328401000034
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 10404.987679999991
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 10001.941652999989
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 9471.430392000002
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 8659.587873999983
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 12949.932230999992
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 11714.703234000011
   }
  ],
  "demotions": [],
- "disagreements": 17,
+ "disagreements": 19,
  "example_conflicts": 0,
  "repeat_streak": 0
 }
