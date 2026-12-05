@@ -1017,6 +1017,42 @@
    ],
    "expected": false,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "CRM & Loyalty Manager - (18-Month Fixed-Term Contract)",
+     "Fixed Term Contract",
+     "\u00a3Competitve basic plus benefits",
+     "Telford"
+    ],
+    [
+     "Up to \u00a313,255 plus OTE of \u00a315,250",
+     "20",
+     "Guildford"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Staff Quality Engineer",
+     "Software Engineering",
+     "109"
+    ],
+    [
+     "Senior Analyst, Commercial Decision Intelligence",
+     "Insight & Analytics",
+     "Fixed Term Contract",
+     "106"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -1316,10 +1352,28 @@
    "outcome": "REMOTE_ERROR",
    "error": "OPENROUTER_RESPONSE_INVALID",
    "ms": 11714.703234000011
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 9142.031117999977
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 9156.139824999997
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 9548.138185000027
   }
  ],
  "demotions": [],
- "disagreements": 19,
+ "disagreements": 20,
  "example_conflicts": 0,
  "repeat_streak": 0
 }
