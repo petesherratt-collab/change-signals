@@ -1053,6 +1053,39 @@
    ],
    "expected": true,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Career site",
+     "Careers Home",
+     "About Us",
+     "Jobs",
+     "Company Benefits",
+     "Employee Testimonials",
+     "Interview Preparation",
+     "CV Advice",
+     "Departments",
+     "Data & privacy",
+     "Departments",
+     "Logistics (STS)",
+     "MFI",
+     "Showroom",
+     "Purchasing",
+     "Facilities",
+     "Recruitment",
+     "All departments",
+     "victorianplumbingplc.com/",
+     "Employee login",
+     "\u00b7",
+     "SSO",
+     "Candidate Connect login"
+    ],
+    []
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -1370,10 +1403,22 @@
    "outcome": "REMOTE_ERROR",
    "error": "OPENROUTER_RESPONSE_INVALID",
    "ms": 9548.138185000027
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 8973.912476000009
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 9438.611283
   }
  ],
  "demotions": [],
- "disagreements": 20,
+ "disagreements": 21,
  "example_conflicts": 0,
  "repeat_streak": 0
 }
