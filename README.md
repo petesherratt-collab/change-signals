@@ -54,3 +54,21 @@ Actions minutes for a private repository fall within the free allowance.
 same money in a FTSE 250 tracker. Sells are listed as avoided. The rules are in
 [`PAPER_TRADING.md`](PAPER_TRADING.md), and the latest report is
 `paper_trades.md` on the `data` branch. It sits alongside the frozen test, not in place of it.
+
+## Health check
+
+Every run ends with `tools/health.py`, which writes `health.md` to the `data` branch
+and to the run's summary page. It grades six things green, amber or red:
+
+| Check | What it looks at |
+|---|---|
+| Polling | Hours since the last successful poll, and pages failing |
+| Model calls | Racing calls failing |
+| Code writing | Repeated failed attempts to write code |
+| Labelling | Changes left unlabelled for more than a day |
+| Credit | OpenRouter balance, and spending per day |
+| Agreement | How often the models agreed |
+
+**Any red check fails the run**, and GitHub emails you about failed scheduled runs.
+The data is committed first, so nothing is lost. The check was added on 2026-12-06,
+after a code-writing fault went unseen for two weeks.

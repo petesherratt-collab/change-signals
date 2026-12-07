@@ -75,6 +75,12 @@ jobs:
       - name: Paper trades
         if: steps.gate.outputs.run == 'true'
         run: python tools/paper_trade.py --labels data/labels.jsonl --out data/paper_trades.md || echo "paper trades failed; labels are kept"
+      - name: Health check
+        id: health
+        if: steps.gate.outputs.run == 'true'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python tools/health.py --data data --out data/health.md || echo "status=red" >> "$GITHUB_OUTPUT"
       - name: Commit data
         if: steps.gate.outputs.run == 'true'
         working-directory: data
@@ -84,3 +90,8 @@ jobs:
           git -c user.name="change-signals bot" -c user.email="actions@users.noreply.github.com" \
             commit -q -m "poll $(date -u +%Y-%m-%dT%H:%MZ)" || echo "nothing to commit"
           git push -q origin data
+      - name: Fail the run if the health check is red (GitHub then emails the owner)
+        if: steps.gate.outputs.run == 'true' && steps.health.outputs.status == 'red'
+        run: |
+          echo "::error::Health check is RED: see health.md on the data branch, or this run's summary."
+          exit 1
