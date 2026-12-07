@@ -1086,6 +1086,133 @@
    ],
    "expected": true,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Senior Analyst, Commercial Decision Intelligence",
+     "04 Dec 2026",
+     "Fixed Term Contract",
+     "Seasonal Sales Assistant",
+     "04 Dec 2026",
+     "Horsham, United Kingdom",
+     "Sales Assistants",
+     "Seasonal Sales Assistant",
+     "04 Dec 2026",
+     "Horsham, United Kingdom",
+     "Sales Assistants",
+     "Seasonal Sales Assistant",
+     "04 Dec 2026",
+     "Chichester",
+     "Sales Assistants",
+     "Seasonal Sales Assistant",
+     "04 Dec 2026",
+     "Chichester",
+     "Sales Assistants",
+     "Coffee Shop Team Leader",
+     "04 Dec 2026",
+     "Cwmbran",
+     "Team Leader - Stores",
+     "106"
+    ],
+    [
+     "Senior Data Scientist",
+     "07 Dec 2026",
+     "Data Scientist",
+     "07 Dec 2026",
+     "Programme Manager (Supply Chain Tech)",
+     "07 Dec 2026",
+     "Hybrid (Leicester, United Kingdom)",
+     "Technology",
+     "Seasonal Barista/Coffee Shop Assistant",
+     "07 Dec 2026",
+     "Oxford",
+     "Coffee Shop Assistants",
+     "Seasonal Barista/Coffee Shop Assistant",
+     "07 Dec 2026",
+     "Oxford",
+     "Coffee Shop Assistants",
+     "Seasonal Barista/Coffee Shop Assistant",
+     "07 Dec 2026",
+     "Inverness, Scotland",
+     "Coffee Shop Assistants",
+     "93"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [],
+    [
+     "07 December 2026"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [],
+    [
+     "Career site",
+     "Careers Home",
+     "About Us",
+     "Jobs",
+     "Company Benefits",
+     "Employee Testimonials",
+     "Interview Preparation",
+     "CV Advice",
+     "Departments",
+     "Data & privacy",
+     "Departments",
+     "Logistics (STS)",
+     "MFI",
+     "Showroom",
+     "Purchasing",
+     "Facilities",
+     "Recruitment",
+     "All departments",
+     "victorianplumbingplc.com/",
+     "Employee login",
+     "\u00b7",
+     "SSO",
+     "Candidate Connect login"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "21 Aug 2026",
+     "Fashion has never been easier to find. So why is getting dressed still so hard?",
+     "New ASOS research reveals a growing gap between discovering fashion and feeling confident wearing it."
+    ],
+    [
+     "07 Dec 2026",
+     "Get ready with ASOS: party season beauty pop-up lands in Covent Garden"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "FIND YOUR NEW HOME IN"
+    ],
+    []
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -1415,10 +1542,52 @@
    "outcome": "REMOTE_ERROR",
    "error": "OPENROUTER_RESPONSE_INVALID",
    "ms": 9438.611283
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 8807.440145999975
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 8410.88591099998
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 9428.467684999987
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 10926.63059900002
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 9990.501796999979
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 10369.878149999977
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REMOTE_ERROR",
+   "error": "OPENROUTER_RESPONSE_INVALID",
+   "ms": 12992.664283000011
   }
  ],
  "demotions": [],
- "disagreements": 21,
+ "disagreements": 23,
  "example_conflicts": 0,
  "repeat_streak": 0
 }
