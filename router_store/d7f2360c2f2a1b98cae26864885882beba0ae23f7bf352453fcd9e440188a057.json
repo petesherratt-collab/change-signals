@@ -1213,6 +1213,84 @@
    ],
    "expected": true,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Senior Data Scientist",
+     "07 Dec 2026",
+     "Hybrid (Leicester/London - United Kingdom)",
+     "Insight & Analytics",
+     "Data Scientist",
+     "07 Dec 2026",
+     "Hybrid (Leicester/London - United Kingdom)",
+     "Insight & Analytics",
+     "Programme Manager (Supply Chain Tech)",
+     "07 Dec 2026",
+     "Hybrid (Leicester, United Kingdom)",
+     "Technology",
+     "Seasonal Barista/Coffee Shop Assistant",
+     "07 Dec 2026",
+     "Oxford",
+     "Seasonal Barista/Coffee Shop Assistant",
+     "07 Dec 2026",
+     "Oxford",
+     "Seasonal Barista/Coffee Shop Assistant",
+     "07 Dec 2026",
+     "Inverness, Scotland",
+     "93"
+    ],
+    [
+     "Seasonal Stock Assistant - Early Morning",
+     "08 Dec 2026",
+     "Derby",
+     "Stock and Trade Assistants",
+     "Seasonal Sales Assistant - Click & Collect",
+     "08 Dec 2026",
+     "Chichester",
+     "Sales Assistants",
+     "Seasonal Evening Sales Assistant",
+     "08 Dec 2026",
+     "Chichester",
+     "Sales Assistants",
+     "Seasonal Stock and Trade Assistant",
+     "08 Dec 2026",
+     "Chichester",
+     "Sales Assistants",
+     "Pausa Coach",
+     "08 Dec 2026",
+     "Blackpool",
+     "Team Leader - Stores",
+     "Barista/Coffee Shop Assistant",
+     "08 Dec 2026",
+     "Yeovil",
+     "102"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "07 December 2026",
+     "Moonpig Group Plc - Transaction in Own Shares",
+     "01 December 2026",
+     "Moonpig Group Plc - Total Voting Rights",
+     "30 November 2026"
+    ],
+    [
+     "08 December 2026",
+     "08 December 2026",
+     "Moonpig Group Plc - Dividend Declaration",
+     "08 December 2026",
+     "Half-year Financial Report"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -1584,10 +1662,23 @@
    "outcome": "REMOTE_ERROR",
    "error": "OPENROUTER_RESPONSE_INVALID",
    "ms": 12992.664283000011
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "outcome": "REJECTED",
+   "gate": {
+    "reason": "EXAMPLE_MISMATCH",
+    "examples": 54,
+    "passed": 35,
+    "saturated": false
+   },
+   "rejected_source": "import re\nfrom collections import Counter\n\ndef solve(page_kind, removed, added):\n    removed = [str(line) for line in removed]\n    added = [str(line) for line in added]\n\n    def normalize_dates(text):\n        text = re.sub(r'\\b\\d{4}-\\d{1,2}-\\d{1,2}\\b', ' DATE ', text)\n        text = re.sub(r'\\b\\d{1,2}[/-]\\d{1,2}[/-]\\d{2,4}\\b', ' DATE ', text)\n        text = re.sub(r'\\b\\d{1,2}(?:st|nd|rd|th)?\\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)[a-z]*[,]?\\s+\\d{2,4}\\b', ' DATE ', text, flags=re.I)\n        text = re.sub(r'\\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)[a-z]*\\s+\\d{1,2}(?:st|nd|rd|th)?[,]?\\s+\\d{2,4}\\b', ' DATE ', text, flags=re.I)\n        text = re.sub(r'\\b\\d{1,2}:\\d{2}(?::\\d{2})?\\s*(?:am|pm)?\\b', ' TIME ', text, flags=re.I)\n        return re.sub(r'\\s+', ' ', text).strip().lower()\n\n    if Counter(normalize_dates(x) for x in removed) == Counter(normalize_dates(x) for x in added):\n        return True\n\n    all_text = ' '.join(removed + added).lower()\n\n    impact_patterns = [\n        r'\\btrading\\b', r'\\bresults?\\b', r'\\brevenue\\b', r'\\bprofits?\\b',\n        r'\\bloss(?:es)?\\b', r'\\bearnings?\\b', r'\\bebitda\\b', r'\\bturnover\\b',\n        r'\\bguidance\\b', r'\\boutlook\\b', r'\\bforecasts?\\b',\n        r'\\bcontracts?\\b', r'\\bcontract award\\b', r'\\bawarded\\b',\n        r'\\bplanning permission\\b', r'\\bplanning application\\b',\n        r'\\bsite(?:s)?\\b', r'\\bfacilit(?:y|ies)\\b', r'\\bplant\\b',\n        r'\\bclos(?:e|es|ed|ing|ure|ures)\\b', r'\\bshut(?:s|ting)? down\\b',\n        r'\\bcease(?:s|d)? operations\\b', r'\\bredundan(?:cy|cies|t)\\b',\n        r'\\bfinanc(?:e|ing|ed)\\b', r'\\bfund(?:ing|ed)\\b', r'\\brefinanc(?:e|ing)\\b',\n        r'\\bdebt\\b', r'\\bequity raise\\b', r'\\bshare placing\\b', r'\\bloan\\b',\n        r'\\bacqui(?:re|res|red|sition)\\b', r'\\bmerger\\b', r'\\btakeover\\b',\n        r'\\bdisposal\\b'\n    ]\n    leadership = re.search(\n        r'\\b(director|board|chair(?:man|woman)?|chief executive|chief financial|'\n        r'chief operating|ceo|cfo|coo|president|senior management|senior manager)\\b'\n        r'.{0,90}\\b(appoint(?:ed|ment)?|join(?:s|ed)?|resign(?:s|ed|ation)?|'\n        r'leav(?:e|es|ing)|depart(?:s|ed|ure)?|retir(?:e|es|ed|ement)|'\n        r'step(?:s)? down|named as)\\b'\n        r'|\\b(appoint(?:ed|ment)?|join(?:s|ed)?|resign(?:s|ed|ation)?|'\n        r'leav(?:e|es|ing)|depart(?:s|ed|ure)?|retir(?:e|es|ed|ement)|'\n        r'step(?:s)? down|named as)\\b.{0,90}'\n        r'\\b(director|board|chair(?:man|woman)?|chief executive|chief financial|'\n        r'chief operating|ceo|cfo|coo|president|senior management|senior manager)\\b',\n        all_text\n    )\n    if leadership:\n        return False\n\n    def is_vacancy(text):\n        return bool(re.search(\n            r'\\b(vacanc(?:y|ies)|job|apply now|application deadline|salary|'\n            r'graduate|apprentice|recruit(?:ment|ing)?|career opportunity|'\n            r'join our team|work with us)\\b',\n            text, re.I\n        ))\n\n    # Exclude routine vacancy descriptions when checking business announcements.\n    impact_text = ' '.join(\n        line for line in removed + added\n        if not (page_kind == 'careers' and is_vacancy(line))\n    ).lower()\n    if any(re.search(pattern, impact_text) for pattern in impact_patterns):\n        return False\n\n    shareholding = re.search(\n        r'\\b(shareholding|share holdings?|major holdings|total voting rights|'\n        r'notification of major holdings|tr-1|holdings notification)\\b',\n        all_text\n    )\n    if shareholding:\n        return True\n\n    ui_pattern = re.compile(\n        r'\\b(cookie|privacy|footer|menu|navigation|breadcrumb|accessibility|'\n        r'subscribe|newsletter|search|contact us|copyright|terms and conditions|'\n        r'skip to content|home page|all rights reserved)\\b',\n        re.I\n    )\n    if all(ui_pattern.search(line) for line in removed + added):\n        return True\n\n    if page_kind == 'careers':\n        old_vacancies = [line for line in removed if is_vacancy(line)]\n        new_vacancies = [line for line in added if is_vacancy(line)]\n        if len(removed) == len(added) == 1 and len(old_vacancies) == len(new_vacancies) == 1:\n            if not re.search(r'\\b(multiple|several|various)\\s+(?:new\\s+)?(?:jobs|vacancies|roles)\\b', all_text):\n                return True\n        if old_vacancies or new_vacancies:\n            return False\n\n    def words(text):\n        return set(re.findall(r'[a-z0-9]+', text.lower()))\n\n    if removed and added:\n        old_words = set().union(*(words(line) for line in removed))\n        new_words = set().union(*(words(line) for line in added))\n        if old_words or new_words:\n            overlap = len(old_words & new_words) / max(len(old_words), len(new_words))\n            if overlap >= 0.75:\n                return True\n\n    return False\n",
+   "ms": 28948.790286000018,
+   "examples": 54
   }
  ],
  "demotions": [],
- "disagreements": 23,
+ "disagreements": 25,
  "example_conflicts": 0,
  "repeat_streak": 0
 }
