@@ -1291,6 +1291,70 @@
    ],
    "expected": false,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Up to \u00a36,627 plus OTE of \u00a38,750"
+    ],
+    [
+     "Branch Assistant",
+     "09 Dec 2026",
+     "Poole",
+     "Permanent",
+     "Up to \u00a313,254.75"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Seasonal Stock Assistant - Early Morning",
+     "08 Dec 2026",
+     "Derby",
+     "Stock and Trade Assistants",
+     "Seasonal Sales Assistant - Click & Collect",
+     "08 Dec 2026",
+     "Chichester",
+     "Seasonal Evening Sales Assistant",
+     "08 Dec 2026",
+     "Chichester",
+     "08 Dec 2026",
+     "Chichester",
+     "Pausa Coach",
+     "08 Dec 2026",
+     "Blackpool",
+     "Team Leader - Stores",
+     "08 Dec 2026",
+     "Yeovil",
+     "102"
+    ],
+    [
+     "Seasonal Barista/Coffee Shop Assistant",
+     "09 Dec 2026",
+     "Bournemouth",
+     "Seasonal Sales Assistant",
+     "09 Dec 2026",
+     "Beckton",
+     "Seasonal Barista/Coffee Shop Assistant",
+     "09 Dec 2026",
+     "Ipswich Anglia Way",
+     "Seasonal Weekend Barista/Coffee Shop Assistant",
+     "09 Dec 2026",
+     "Farnborough",
+     "09 Dec 2026",
+     "Farnborough",
+     "09 Dec 2026",
+     "Truro",
+     "108"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -1678,7 +1742,7 @@
   }
  ],
  "demotions": [],
- "disagreements": 25,
+ "disagreements": 26,
  "example_conflicts": 0,
  "repeat_streak": 0
 }
