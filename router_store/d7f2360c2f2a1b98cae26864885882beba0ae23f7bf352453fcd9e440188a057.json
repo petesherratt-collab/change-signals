@@ -1355,6 +1355,58 @@
    ],
    "expected": false,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Coventry",
+     "Up to \u00a313,255 plus OTE of \u00a315,625",
+     "03 Dec 2026",
+     "Edinburgh",
+     "02 Dec 2026",
+     "Edinburgh"
+    ],
+    [
+     "Director of E-Commerce",
+     "01 Dec 2026",
+     "Leicester",
+     "\u00a3Competitive basic plus benefits and bonus",
+     "Class 1 Driver - Nights",
+     "30 Nov 2026",
+     "Leicester",
+     "\u00a344,634 basic plus benefits and bonus",
+     "48",
+     "HR Advisor",
+     "27 Nov 2026",
+     "Leicester",
+     "\u00a3Competitve baisc plus benefits"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Seasonal Weekend Barista/Coffee Shop Assistant",
+     "Farnborough",
+     "Seasonal Stock and Trade Assistant",
+     "Farnborough",
+     "108"
+    ],
+    [
+     "10 Dec 2026",
+     "Livingston",
+     "Seasonal Evening Sales Assistant",
+     "10 Dec 2026",
+     "Cheltenham",
+     "102"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -1744,5 +1796,5 @@
  "demotions": [],
  "disagreements": 26,
  "example_conflicts": 0,
- "repeat_streak": 0
+ "repeat_streak": 1
 }
