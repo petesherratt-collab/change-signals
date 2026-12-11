@@ -1407,6 +1407,102 @@
    ],
    "expected": false,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Bournemouth",
+     "Barista/Coffee Shop Assistant",
+     "Truro",
+     "102"
+    ],
+    [
+     "Process Team Leader",
+     "11 Dec 2026",
+     "Team Leader - Stores",
+     "Seasonal Weekend Barista/Coffee Shop Assistant",
+     "Farnborough",
+     "95"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "5.193.2.1"
+    ],
+    [
+     "5.194.3.1"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "board",
+    [
+     "Natasja Laheij",
+     "Chair",
+     "Read more",
+     "William Barker",
+     "Deputy Chair",
+     "Read more",
+     "Jos\u00e9 Antonio Ramos Calamonte",
+     "Chief Executive Officer",
+     "Read more",
+     "Aaron Izzard",
+     "Chief Financial Officer",
+     "Read more",
+     "Jos\u00e9 Manuel Mart\u00ednez Guti\u00e9rrez",
+     "Senior Independent Director",
+     "Read more",
+     "Christine Cross",
+     "Independent Non-executive Director",
+     "Read more",
+     "Wei Gao",
+     "Independent Non-executive Director",
+     "Read more",
+     "Marie Gulin-Merle",
+     "Independent Non-executive Director",
+     "Read more",
+     "Jon Kamaluddin",
+     "Independent Non-executive Director",
+     "Read more",
+     "Nick Robertson",
+     "Founder and Non-executive Director",
+     "Read more",
+     "Anna Maria Rugarli",
+     "Independent Non-executive Director",
+     "Read more",
+     "Rishi Sharma",
+     "General Counsel & Company Secretary",
+     "Read more"
+    ],
+    []
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "Marston's solar rollout shines at national industry awards",
+     "Marston's solar rollout partnership with Two Blues Solar has been named Sustainability Initiative of the Year at the Solar & Storage Live Awards."
+    ],
+    [
+     "Latest",
+     "Marston\u2019s Annual Report and Accounts for 2026 is now available",
+     "Our microsite is available for you to view and download the report and accounts."
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -1794,7 +1890,7 @@
   }
  ],
  "demotions": [],
- "disagreements": 26,
+ "disagreements": 27,
  "example_conflicts": 0,
- "repeat_streak": 1
+ "repeat_streak": 0
 }
