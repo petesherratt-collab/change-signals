@@ -1503,6 +1503,25 @@
    ],
    "expected": false,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Seasonal Weekend Barista/Coffee Shop Assistant",
+     "Farnborough",
+     "95"
+    ],
+    [
+     "Seasonal Sales Assistant - Made To Measure Advisor",
+     "13 Dec 2026",
+     "Belfast, Northern Ireland",
+     "Not Specified",
+     "96"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -1892,5 +1911,5 @@
  "demotions": [],
  "disagreements": 27,
  "example_conflicts": 0,
- "repeat_streak": 1
+ "repeat_streak": 0
 }
