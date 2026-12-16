@@ -1589,6 +1589,134 @@
    ],
    "expected": false,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "HR Advisor",
+     "27 Nov 2026",
+     "\u00a3Competitve baisc plus benefits"
+    ],
+    [
+     "Product Assistant",
+     "15 Dec 2026",
+     "\u00a326,209 plus benefits"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Big adventures. Fresh perspectives. Passion unleashed."
+    ],
+    []
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [],
+    [
+     "2026",
+     "2025",
+     "2024",
+     "2023",
+     "Archive",
+     "07 Dec 2026",
+     "Get ready with ASOS: party season beauty pop-up lands in Covent Garden",
+     "04 Dec 2026",
+     "ASOS continues to strengthen menswear offer with the launch of Dime, Aelfric Eden, Colt MCR and Billionaire Boys Club",
+     "30 Nov 2026",
+     "ASOS and Law Roach Bring Their Shared Vision of Style to The Fashion Awards",
+     "17 Nov 2026",
+     "ASOS welcomes Florence by Mills fashion, becoming first UK and EU wholesale partner",
+     "11 Nov 2026",
+     "ASOS brings together a star studded cast in the \u201cASOS Hotline\u201d",
+     "Ziwe and Farron Clark help solve customers\u2019 festive style dilemmas alongside magazine cover stars Olivia Neill and Harry Collett styled by Law Roach",
+     "21 Oct 2026",
+     "Topshop launches exclusive capsule collection with acclaimed womenswear label Talia Byre",
+     "20 Oct 2026",
+     "ASOS appoints Nick Goodchild as AI & Creative Studios Director",
+     "13 Oct 2026",
+     "REIGN STUDIO LAUNCHES ON ASOS AFTER SCALEUP INCUBATOR WIN",
+     "British lingerie brand Reign Studio brings its fashion-first approach to fuller-bust lingerie to ASOS",
+     "09 Oct 2026",
+     "adidas Originals and ASOS unveil Collection 05, a maximalist take on \u201980s sportswear",
+     "The latest womenswear collection launches exclusively on ASOS before arriving at the adidas Champs-\u00c9lys\u00e9es store for a four-day Paris pop-up",
+     "09 Oct 2026",
+     "adidas Originals x ASOS present Collection 05, a new take on modern menswear",
+     "The latest menswear collection launches exclusively on ASOS before arriving at the adidas Champs-\u00c9lys\u00e9es store for a four-day Paris pop-up",
+     "24 Sept 2026",
+     "ASOS launches Adaptive collection, putting style at the heart of accessible fashion, co-created with Disabled customers and Tilting the Lens",
+     "Focusing on occasion wear, the collection spans womenswear, menswear and curve, with fashion-led pieces featuring adaptive details that include magnetic fastenings, discreet access points and designs created especially for seated wearers.",
+     "19 Sept 2026",
+     "ASOS Names Law Roach Stylist in Residence in New Creative Partnership",
+     "The acclaimed Image Architect joins ASOS as its first-ever Stylist in Residence, bringing his distinctive creative vision to campaigns, and cultural storytelling.",
+     "18 Sept 2026",
+     "Watch Party hosted by Lyas, in partnership with ASOS: The only London event of the season at London Fashion Week",
+     "The community-first fashion experience brings fans together for a live screening of Chopova Lowena's SS27 runway show, as ASOS joins La Watch Party in bringing fashion fans closer to the action.",
+     "04 Sept 2026",
+     "The wait is over. The ASOS Advent Calendar is here.",
+     "ASOS curates the ultimate beauty countdown for 2026.",
+     "28 Aug 2026",
+     "ASOS expands fragrance line-up with the hottest names in scent",
+     "26 Aug 2026",
+     "ASOS steps up its premium accessories game with cult handbag brands and elevated footwear",
+     "25 Aug 2026",
+     "ASOS and Barbour Partner with Artist Jimmy Turrell to Transform Ten Iconic Jackets into Wearable Art",
+     "Cut from Barbour Heritage. Reimagined and Styled by ASOS. Illustrated by Jimmy Turrell.",
+     "24 Aug 2026",
+     "Topshop and Cara Delevingne unveil long-awaited, first co-designed capsule collection",
+     "Previous",
+     "1",
+     "2",
+     "3",
+     "...",
+     "11",
+     "Next"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "The impact of fireworks on pets",
+     "The impact of fireworks on pets",
+     "23 Oct 2026",
+     "24 Aug 2026",
+     "Century-old tortoise back on his feet after leg amputation",
+     "17 Aug 2026",
+     "Catch of the day \u2013 a Shar Pei puppy named Obi",
+     "11 Aug 2026",
+     "Two crabs, one Ring doorbell and a Bolton garden 30 miles from the sea",
+     "04 Aug 2026",
+     "A 10 second method every dog owner should know for bee stings"
+    ],
+    [
+     "12 Christmas traditions to enjoy with your pet this festive season",
+     "12 Christmas traditions to enjoy with your pet this festive season",
+     "11 Dec 2026",
+     "08 Dec 2026",
+     "Viral Pets at Home Giant Luxury Advent Calendars return for 2026",
+     "30 Nov 2026",
+     "Bongo the Springer Spaniel gets a nasty shock after battery snack lands him in surgery",
+     "16 Nov 2026",
+     "Vet Nurse hitches lift in passing delivery van to save a whippet's life",
+     "26 Oct 2026",
+     "Hawk lays an egg during surgery at New Malden vet practice"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -1976,7 +2104,7 @@
   }
  ],
  "demotions": [],
- "disagreements": 29,
+ "disagreements": 31,
  "example_conflicts": 0,
  "repeat_streak": 0
 }
