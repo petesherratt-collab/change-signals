@@ -1717,6 +1717,48 @@
    ],
    "expected": true,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Class 1 Driver - Nights",
+     "30 Nov 2026",
+     "\u00a344,634 basic plus benefits and bonus",
+     "48"
+    ],
+    [
+     "Store Manager",
+     "16 Dec 2026",
+     "Rochester",
+     "Retail Management",
+     "Up to \u00a330,000 plus OTE of \u00a338,000",
+     "40"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Seasonal Sales Assistant - Made To Measure Advisor",
+     "13 Dec 2026",
+     "Belfast, Northern Ireland",
+     "Sales Assistants",
+     "Not Specified",
+     "83"
+    ],
+    [
+     "People Partner (Employee Relations)",
+     "16 Dec 2026",
+     "Barrow in Furness, Blackpool, Carlisle, Lancaster, Trafford",
+     "71"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -2104,7 +2146,7 @@
   }
  ],
  "demotions": [],
- "disagreements": 31,
+ "disagreements": 34,
  "example_conflicts": 0,
  "repeat_streak": 0
 }
