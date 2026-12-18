@@ -1759,6 +1759,21 @@
    ],
    "expected": true,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "Dunelm and British Heart Foundation partnership surpasses \u00a31 million milestone in support of lifesaving research",
+     "Partnership allows customers to give furniture and mattresses a second life, supporting a more circular economy"
+    ],
+    [
+     "Dunelm Steps Up Major Store Investment Programme",
+     "Doncaster transformation showcases Dunelm\u2019s most modern store, with investment supporting up to 10 new openings a year, 50 store renewals and additional refits"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -2146,7 +2161,7 @@
   }
  ],
  "demotions": [],
- "disagreements": 34,
+ "disagreements": 39,
  "example_conflicts": 0,
- "repeat_streak": 0
+ "repeat_streak": 1
 }
