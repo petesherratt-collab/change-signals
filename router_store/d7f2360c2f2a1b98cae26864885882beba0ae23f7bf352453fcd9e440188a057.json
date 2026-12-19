@@ -1774,6 +1774,85 @@
    ],
    "expected": false,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "[FUR]",
+     "[FUR]"
+    ],
+    [
+     "18 December 2026 16:34",
+     "PDMR Transaction & Total Voting Rights",
+     "18 December 2026 15:58"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Trunk Driver",
+     "66"
+    ],
+    [
+     "Principal GRC Specialist",
+     "18 Dec 2026",
+     "Technology",
+     "62"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "board",
+    [],
+    [
+     "Natasja Laheij",
+     "Chair",
+     "Read more",
+     "William Barker",
+     "Deputy Chair",
+     "Read more",
+     "Jos\u00e9 Antonio Ramos Calamonte",
+     "Chief Executive Officer",
+     "Read more",
+     "Aaron Izzard",
+     "Chief Financial Officer",
+     "Read more",
+     "Jos\u00e9 Manuel Mart\u00ednez Guti\u00e9rrez",
+     "Senior Independent Director",
+     "Read more",
+     "Christine Cross",
+     "Independent Non-executive Director",
+     "Read more",
+     "Wei Gao",
+     "Independent Non-executive Director",
+     "Read more",
+     "Marie Gulin-Merle",
+     "Independent Non-executive Director",
+     "Read more",
+     "Jon Kamaluddin",
+     "Independent Non-executive Director",
+     "Read more",
+     "Nick Robertson",
+     "Founder and Non-executive Director",
+     "Read more",
+     "Anna Maria Rugarli",
+     "Independent Non-executive Director",
+     "Read more",
+     "Rishi Sharma",
+     "General Counsel & Company Secretary",
+     "Read more"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -2161,7 +2240,7 @@
   }
  ],
  "demotions": [],
- "disagreements": 39,
+ "disagreements": 41,
  "example_conflicts": 0,
  "repeat_streak": 1
 }
