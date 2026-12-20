@@ -1853,6 +1853,34 @@
    ],
    "expected": false,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "board",
+    [
+     "LSE: BOWL",
+     "delayed",
+     "15",
+     "min"
+    ],
+    []
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "LSE: BOWL",
+     "delayed",
+     "15",
+     "min"
+    ],
+    []
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -2242,5 +2270,5 @@
  "demotions": [],
  "disagreements": 41,
  "example_conflicts": 0,
- "repeat_streak": 1
+ "repeat_streak": 2
 }
