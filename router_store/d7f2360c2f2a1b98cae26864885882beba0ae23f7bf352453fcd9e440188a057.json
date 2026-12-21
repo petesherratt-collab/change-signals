@@ -1881,6 +1881,53 @@
    ],
    "expected": true,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "board",
+    [],
+    [
+     "LSE: BOWL",
+     "\u00b7 0.0p \u00b7 0.00%",
+     "delayed",
+     "15",
+     "min"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [],
+    [
+     "LSE: BOWL",
+     "\u00b7 0.0p \u00b7 0.00%",
+     "delayed",
+     "15",
+     "min"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "18 Dec 2026",
+     "Canterbury",
+     "Up to \u00a36,627 plus OTE of \u00a38,125",
+     "10"
+    ],
+    [
+     "Guildford",
+     "Up to \u00a319,882 plus OTE of \u00a323,250"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -2268,7 +2315,7 @@
   }
  ],
  "demotions": [],
- "disagreements": 41,
+ "disagreements": 43,
  "example_conflicts": 0,
  "repeat_streak": 2
 }
