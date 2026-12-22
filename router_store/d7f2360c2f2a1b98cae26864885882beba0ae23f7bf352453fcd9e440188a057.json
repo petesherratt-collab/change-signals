@@ -1928,6 +1928,34 @@
    ],
    "expected": true,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "\u00b7 0.0p \u00b7 0.00%"
+    ],
+    [
+     "A sustainable estate",
+     "Outstanding workplaces",
+     "Safe and inclusive centres"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "60"
+    ],
+    [
+     "57"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -2315,7 +2343,7 @@
   }
  ],
  "demotions": [],
- "disagreements": 43,
+ "disagreements": 46,
  "example_conflicts": 0,
  "repeat_streak": 2
 }
