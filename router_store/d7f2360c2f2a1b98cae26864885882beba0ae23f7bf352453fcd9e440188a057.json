@@ -1956,6 +1956,19 @@
    ],
    "expected": false,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "08 December 2026"
+    ],
+    [
+     "23 December 2026"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -2343,7 +2356,7 @@
   }
  ],
  "demotions": [],
- "disagreements": 46,
+ "disagreements": 47,
  "example_conflicts": 0,
- "repeat_streak": 2
+ "repeat_streak": 0
 }
