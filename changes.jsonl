@@ -132,3 +132,4 @@
 {"check": "Moonpig Group | news", "company": "Moonpig Group", "kind": "news", "poll_id": 1538, "polled_at": "2026-12-23T13:56:13+00:00", "removed": ["08 December 2026"], "added": ["23 December 2026"], "removed_total": 1, "added_total": 1}
 {"check": "Topps Group | news", "company": "Topps Group", "kind": "news", "poll_id": 1577, "polled_at": "2026-12-24T13:59:10+00:00", "removed": ["[FUR]", "[FUR]"], "added": [], "removed_total": 2, "added_total": 0}
 {"check": "Dunelm | careers", "company": "Dunelm", "kind": "careers", "poll_id": 1584, "polled_at": "2026-12-24T13:59:16+00:00", "removed": ["54"], "added": ["53"], "removed_total": 1, "added_total": 1}
+{"check": "Topps Group | news", "company": "Topps Group", "kind": "news", "poll_id": 1628, "polled_at": "2026-12-25T13:56:47+00:00", "removed": [], "added": ["[FUR]", "[FUR]"], "removed_total": 0, "added_total": 2}
