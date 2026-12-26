@@ -16,5 +16,6 @@
 | 2026-12-10 | Topps Group | buy | skipped: already held | 2026-12-11 | 32.80 | 2026-12-24 | 26.40 | - | - | £18.87 |
 | 2026-12-18 | Dunelm | buy | open | 2026-12-21 | 783.00 | 2026-12-24 | 781.50 | £983.16 | −£16.84 | £5.70 |
 | 2026-12-19 | Virgin Wines | sell | avoided | 2026-12-21 | 23.50 | 2026-12-24 | 22.50 | £943.13 | −£56.87 | £5.70 |
+| 2026-12-26 | Virgin Wines | sell | waiting for next close | | | | | | | |
 
 Prices are Yahoo Finance daily closes (UK shares in pence). Open trades are valued at the latest close.

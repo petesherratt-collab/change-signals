@@ -1969,6 +1969,21 @@
    ],
    "expected": true,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "Halloween 2026",
+     "Read article on Halloween 2026"
+    ],
+    [
+     "Wetherspoon January Sale 2027",
+     "Read article on Wetherspoon January Sale 2027"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -2358,5 +2373,5 @@
  "demotions": [],
  "disagreements": 50,
  "example_conflicts": 0,
- "repeat_streak": 0
+ "repeat_streak": 2
 }
