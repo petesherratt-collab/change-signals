@@ -1984,6 +1984,35 @@
    ],
    "expected": true,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "28 Mar 2025",
+     "Appointment of Non-Executive Director"
+    ],
+    [
+     "29 Dec 2026",
+     "GLP-1s present growing opportunity for gyms, new research finds",
+     "(3.88 mb)"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "careers",
+    [
+     "Product Assistant"
+    ],
+    [
+     "Buying Assistant"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -2371,7 +2400,7 @@
   }
  ],
  "demotions": [],
- "disagreements": 53,
+ "disagreements": 54,
  "example_conflicts": 0,
- "repeat_streak": 4
+ "repeat_streak": 0
 }
