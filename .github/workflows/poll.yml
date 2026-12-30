@@ -38,11 +38,6 @@ jobs:
           else
             echo "run=true" >> "$GITHUB_OUTPUT"
           fi
-      - uses: actions/checkout@v4
-        if: steps.gate.outputs.run == 'true'
-        with:
-          repository: petesherratt-collab/Adaptive_Router
-          path: router
       - uses: actions/setup-python@v5
         if: steps.gate.outputs.run == 'true'
         with: {python-version: "3.12"}
