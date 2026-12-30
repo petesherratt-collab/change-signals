@@ -2013,6 +2013,19 @@
    ],
    "expected": true,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "14 December 2026"
+    ],
+    [
+     "30 December 2026"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -2400,7 +2413,7 @@
   }
  ],
  "demotions": [],
- "disagreements": 54,
+ "disagreements": 57,
  "example_conflicts": 0,
  "repeat_streak": 0
 }
