@@ -2026,6 +2026,33 @@
    ],
    "expected": true,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "board",
+    [
+     "Jock was formally the Senior Independent Director and Audit Committee Chair of Barratt Redrow PLC; Chair of Enquest PLC; and Hill & Smith Holdings PLC, having also previously served on the Boards of Dixon Carphone Warehouse PLC, Oxford Instruments PLC and A&J Mucklow Group PLC. Jock, therefore, brings extensive experience across a range of sectors and spent 30 years with Ernst and Young LLP holding a number of leadership positions both in the UK and globally.",
+     "Chair of  Audit Committee",
+     "Tom Singer",
+     "Tom Singer",
+     "Chair of  Audit Committee",
+     "Non-Executive Director since 16 September 2020, and Chair of the Audit Committee since 1 January 2021.",
+     "Tom is a Non-Executive Director and Audit Committee Chair of Mukuru and a Non-Executive Director and Audit Committee Chair of Vue International Group.",
+     "Tom was the Senior Independent Director and Chair of the Audit and Remuneration Committees at DP Eurasia NV; Chair of the Audit Committee at Liberty Living; and a Non-Executive Director and Chair of the Audit Committee at Mediclinic International plc. Previously, he served as CFO of InterContinental Hotels Group plc, Group Finance Director of British United Provident Association (\u201cBUPA\u201d), CFO and Chief Operating Officer of William Hill plc and Finance Director of Moss Bros plc, having started his career in professional services and spending a total of 12 years at Price Waterhouse and McKinsey.",
+     "Tom brings extensive experience of strategy development, corporate governance and numerous finance disciplines.",
+     "Non-Executive Director since 1 November 2026.",
+     "Non-Executive Director since 1 November 2026."
+    ],
+    [
+     "Jock was appointed Chair on 10 September 2026.",
+     "Additional role",
+     "Non-Executive Director",
+     "Non-Executive Director",
+     "Non-Executive Director since 1 November 2026, and Chair of the Audit Committee since 31 December 2026."
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -2413,7 +2440,7 @@
   }
  ],
  "demotions": [],
- "disagreements": 57,
+ "disagreements": 59,
  "example_conflicts": 0,
- "repeat_streak": 0
+ "repeat_streak": 2
 }
