@@ -1,10 +1,10 @@
 # Score
 
-Labels: 155; buy/sell events: 12
+Labels: 167; buy/sell events: 12
 
-Router: routes {'model': 155}; models agreed on 109/155 observed; median 4406 ms
+Router: routes {'model': 167}; models agreed on 118/167 observed; median 4214 ms
 
-Labels: {'irrelevant': 143, 'sell': 5, 'buy': 7}
+Labels: {'irrelevant': 155, 'sell': 5, 'buy': 7}
 
 | horizon | side | events scored | mean excess | share beating benchmark |
 |---|---|---|---|---|

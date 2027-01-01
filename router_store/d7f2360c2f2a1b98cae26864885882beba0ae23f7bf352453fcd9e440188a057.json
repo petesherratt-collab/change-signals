@@ -2053,6 +2053,96 @@
    ],
    "expected": false,
    "source": "model_agreement"
+  },
+  {
+   "args": [
+    "board",
+    [
+     "Richard Hutton"
+    ],
+    [
+     "Ben Waldron"
+    ]
+   ],
+   "expected": false,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "Copyright \u00a9 2013 - 2026 Greggs plc"
+    ],
+    [
+     "Copyright \u00a9 2013 - 2027 Greggs plc"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "board",
+    [
+     "\u00a9 2026 Domino's Pizza Group plc."
+    ],
+    [
+     "\u00a9 2027 Domino's Pizza Group plc."
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "2021",
+     "\u00a9 2026 Domino's Pizza Group plc."
+    ],
+    [
+     "\u00a9 2027 Domino's Pizza Group plc."
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "board",
+    [
+     "2026"
+    ],
+    [
+     "2027"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [],
+    [
+     "2027"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
+  },
+  {
+   "args": [
+    "news",
+    [
+     "\u00a9 Crest Nicholson 2026"
+    ],
+    [
+     "\u00a9 Crest Nicholson 2027"
+    ]
+   ],
+   "expected": true,
+   "source": "model_agreement"
   }
  ],
  "function": null,
@@ -2440,7 +2530,7 @@
   }
  ],
  "demotions": [],
- "disagreements": 59,
+ "disagreements": 62,
  "example_conflicts": 0,
- "repeat_streak": 2
+ "repeat_streak": 0
 }
